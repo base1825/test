@@ -17,20 +17,20 @@ export default function App() {
         placeholder="Enter your email"
         value={email}
         onChangeText={setEmail}
-        keyboardType="email-address"   // ✅ ensures email input type
+        keyboardType="email-address"   //  email input type
         autoCapitalize="none"
       />
       <TextInput
         style={styles.input}
         placeholder="Enter your password"
         value={password}
-        onChangeText={setPassword}
-        secureTextEntry                 // ✅ hides password text
+        onChangeText={setPassword} // password input
+        secureTextEntry                 
       />
       <Button 
         title="Submit" 
         onPress={handlePress} 
-        color="#1E90FF"                // Optional: blue button
+        color="#1E90FF"                
       />
     </View>
   );
